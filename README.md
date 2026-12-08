@@ -28,17 +28,6 @@ Desenvolvedor Full Stack, técnico em Redes de Computadores e estudante de Siste
 
 ## Atividade
 
-<table>
-  <tr>
-    <td width="42%" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=arisioandradee&show_icons=true&hide_rank=true&theme=transparent&title_color=E9B864&icon_color=C48A3A&text_color=c9d1d9&hide_border=true&bg_color=0d1117" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arisioandradee&layout=compact&theme=transparent&title_color=E9B864&text_color=c9d1d9&hide_border=true&bg_color=0d1117" />
-    </td>
-    <td width="58%" valign="middle">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arisioandradee&bg_color=0d1117&color=E9B864&line=C48A3A&point=F2C265&area=true&area_color=C48A3A&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" />
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <picture>
